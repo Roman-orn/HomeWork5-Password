@@ -6,7 +6,6 @@ public class Main {
     static void main(String[] args){
 
         Scanner sc = new Scanner(System.in);
-
         while(true){
             System.out.print("Input password: ");
             password = sc.nextLine();
